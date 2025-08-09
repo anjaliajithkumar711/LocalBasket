@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Basket</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-image: url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6'); /* Leafy background */
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+        h1 {
+            font-size: 4rem;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+            margin-bottom: 40px;
+        }
+        .button-container {
+            display: flex;
+            gap: 20px;
+        }
+        button {
+            background-color: rgba(0, 128, 0, 0.8);
+            border: none;
+            padding: 15px 30px;
+            color: white;
+            font-size: 1.2rem;
+            cursor: pointer;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+        button:hover {
+            background-color: rgba(0, 100, 0, 0.9);
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <h1>Local Basket</h1>
+    <div class="button-container">
+        <button onclick="window.location.href='/accounts/login/'">Login</button>
+        <button onclick="window.location.href='/accounts/register/'">Register</button>
+    </div>
+</body>
+</html>
